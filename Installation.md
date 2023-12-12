@@ -7,4 +7,4 @@ Cenero appkit is a framework that leverages the Crestron SIMPL Sharp SDK.  Cener
 
 Each folder in this repository includes specific guides.
 
-![Readme Image](https://github.com/CeneroLLC/Cenero-App-Kit-Docs/blob/main/home.gif)
+![Readme Image](../../main/home.gif)
